@@ -22,7 +22,7 @@ An interactive, romantic surprise love story website built with **React**, **Nex
 
 ---
 
-## 🚀 How to Run
+## 🚀 How to Run Locally
 
 1. Install dependencies:
    ```bash
@@ -33,3 +33,22 @@ An interactive, romantic surprise love story website built with **React**, **Nex
    npm run dev
    ```
 3. Open `http://localhost:3000` in your browser.
+
+---
+
+## 🌐 Deploy to Vercel (1-Click Deployment)
+
+This project is fully optimized and configured for seamless deployment on **[Vercel](https://vercel.com)**.
+
+### Method 1: Import via Vercel Web Dashboard (Recommended)
+1. Push this repository to your GitHub account (`https://github.com/Ayush2005-AIML/Romantic-love-surprize.git`).
+2. Go to **[Vercel Dashboard](https://vercel.com/new)**.
+3. Click **"Add New..."** > **"Project"**.
+4. Import your `Romantic-love-surprize` repository.
+5. Next.js preset will be automatically detected (Framework Preset: `Next.js`).
+6. Click **Deploy**. Your live romantic surprise URL will be ready in seconds!
+
+### Method 2: Deploy with Vercel CLI
+```bash
+npx vercel
+```
